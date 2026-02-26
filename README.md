@@ -157,6 +157,9 @@ Useful when global styles are not enough.
 
 example structure -- 
 
+
+```text
+
 .
 ├─ app/                          # REQUIRED (Next.js routing)
 │   ├─ layout.tsx                # Root layout (html, body, providers)
@@ -212,4 +215,4 @@ example structure --
 │   └─ index.ts
 │
 └─ middleware.ts                 # Middleware (auth, redirects, etc.)
-
+```
