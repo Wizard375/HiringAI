@@ -1,0 +1,62 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Gradient -->
+  <defs>
+    <linearGradient id="og-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EC4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#og-gradient)"/>
+  
+  <!-- Decorative Elements -->
+  <circle cx="1000" cy="100" r="150" fill="#8B5CF6" opacity="0.1"/>
+  <circle cx="200" cy="500" r="100" fill="#EC4899" opacity="0.1"/>
+  
+  <!-- Logo (Large) -->
+  <g transform="translate(100, 200)">
+    <rect width="180" height="180" rx="36" fill="url(#accent-gradient)"/>
+    <g transform="translate(45, 50)">
+      <rect x="5" y="30" width="80" height="50" rx="5" fill="white" opacity="0.95"/>
+      <path d="M30 30 V15 Q30 10 35 10 H55 Q60 10 60 15 V30" stroke="white" stroke-width="5" fill="none" opacity="0.95"/>
+      <rect x="35" y="52" width="20" height="8" rx="3" fill="#1a1a2e"/>
+    </g>
+  </g>
+  
+  <!-- Text Content -->
+  <text x="350" y="280" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="white">
+    HiringBazar CRM
+  </text>
+  
+  <text x="350" y="340" font-family="Arial, sans-serif" font-size="36" fill="#A0AEC0">
+    Your Gateway to Dream Jobs
+  </text>
+  
+  <!-- Feature Pills -->
+  <g transform="translate(350, 380)">
+    <rect width="200" height="50" rx="25" fill="#8B5CF6" opacity="0.2"/>
+    <text x="100" y="33" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle">
+      ✨ AI-Powered
+    </text>
+  </g>
+  
+  <g transform="translate(570, 380)">
+    <rect width="200" height="50" rx="25" fill="#EC4899" opacity="0.2"/>
+    <text x="100" y="33" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle">
+      ⚡ Lightning Fast
+    </text>
+  </g>
+  
+  <g transform="translate(790, 380)">
+    <rect width="200" height="50" rx="25" fill="#8B5CF6" opacity="0.2"/>
+    <text x="100" y="33" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle">
+      🛡️ Verified
+    </text>
+  </g>
+</svg>

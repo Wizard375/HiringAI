@@ -216,3 +216,63 @@ example structure --
 │
 └─ middleware.ts                 # Middleware (auth, redirects, etc.)
 ```
+=======================================
+//Suyash Frontend Structure
+=======================================
+
+src/
+│
+├── app/
+│   ├── (marketing)/                 # Public website
+│   │   ├── layout.tsx               # Marketing layout (Navbar + Footer)
+│   │   ├── page.tsx                 
+│   │   ├── pricing/page.tsx
+│   │   ├── about/page.tsx
+│   │   └── _sections/               # Landing-only components
+│   │       ├── Hero.tsx
+│   │       ├── Stats.tsx
+│   │       ├── Features.tsx
+│   │       ├── Testimonials.tsx
+│   │       └── CTA.tsx
+│   │
+│   ├── (auth)/                      # Authentication
+│   │   ├── layout.tsx               # Minimal auth layout
+│   │   ├── signin/page.tsx
+│   │   ├── signup/page.tsx
+│   │   ├── forgot-password/page.tsx
+│   │   └── verify-otp/page.tsx
+│   │
+│   ├── (dashboard)/                 # Protected app area
+│   │   ├── layout.tsx               # Sidebar layout
+│   │   ├── dashboard/page.tsx
+│   │   ├── admin/page.tsx
+│   │   └── settings/page.tsx
+│   │
+│   ├── api/                         # API routes
+│   │
+│   ├── layout.tsx                   # Root layout
+│   ├── globals.css
+│   └── not-found.tsx
+│
+├── components/                      # GLOBAL reusable components only
+│   ├── ui/                          # Design system components
+│   │   ├── Button.tsx
+│   │   ├── Container.tsx
+│   │   ├── Badge.tsx
+│   │   └── Card.tsx
+│   │
+│   ├── layout/
+│   │   ├── Navbar.tsx
+│   │   ├── Footer.tsx
+│   │   └── Sidebar.tsx
+│
+├── lib/                             # Config, helpers
+│   ├── axios.ts
+│   ├── auth.ts
+│   └── utils.ts
+│
+├── services/                        # API calls
+├── hooks/
+├── store/
+├── types/
+├── constants/
