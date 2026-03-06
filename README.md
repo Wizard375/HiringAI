@@ -35,8 +35,6 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
-
-
 ## 📁 Project Folder Structure
 
 This project uses **Next.js App Router** with a `src/` directory for better organization.
@@ -68,30 +66,31 @@ The `app/` directory uses **Next.js App Router**, where **folders define routes*
 
 ### `layout.tsx`
 
-* Root layout for the entire app
-* Defines `<html>`, `<body>`, metadata, and shared UI
-* Wraps all pages
+- Root layout for the entire app
+- Defines `<html>`, `<body>`, metadata, and shared UI
+- Wraps all pages
 
 ### `page.tsx`
 
-* Home page of the application
-* Accessible at `/`
+- Home page of the application
+- Accessible at `/`
 
 ### `globals.css`
 
-* Global styles applied across the app
-* Imported once in `layout.tsx`
+- Global styles applied across the app
+- Imported once in `layout.tsx`
 
 ### `api/`
 
-* Backend API routes
-* Each folder maps to an endpoint
+- Backend API routes
+- Each folder maps to an endpoint
 
 Example:
 
 ```text
 app/api/users/route.ts → /api/users
 ```
+
 If you have:
 
 app/api/users/route.ts
@@ -104,17 +103,16 @@ So on localhost:
 
 http://localhost:3000/api/users
 
-
 ---
 
 ## `components/` — Reusable UI Components
 
 Contains shared React components such as:
 
-* buttons
-* forms
-* modals
-* layout elements
+- buttons
+- forms
+- modals
+- layout elements
 
 These components are reused across pages and layouts.
 
@@ -124,11 +122,11 @@ These components are reused across pages and layouts.
 
 Holds non-UI logic, such as:
 
-* API helpers
-* database clients
-* authentication utilities
-* constants
-* validation logic
+- API helpers
+- database clients
+- authentication utilities
+- constants
+- validation logic
 
 Keeps logic separate from presentation.
 
@@ -138,9 +136,9 @@ Keeps logic separate from presentation.
 
 Optional folder for:
 
-* CSS modules
-* theme files
-* component-specific styles
+- CSS modules
+- theme files
+- component-specific styles
 
 Useful when global styles are not enough.
 
@@ -148,15 +146,14 @@ Useful when global styles are not enough.
 
 ## 🧠 Key Concepts
 
-* **File-based routing**: folder structure defines URLs
-* **Server Components by default**
-* **API routes built into the app**
-* **Clear separation of concerns**
+- **File-based routing**: folder structure defines URLs
+- **Server Components by default**
+- **API routes built into the app**
+- **Clear separation of concerns**
 
 ---
 
-example structure -- 
-
+example structure --
 
 ```text
 
@@ -216,63 +213,64 @@ example structure --
 │
 └─ middleware.ts                 # Middleware (auth, redirects, etc.)
 ```
-=======================================
-//Suyash Frontend Structure
-=======================================
 
+## Suyash Frontend Structure
+
+```text
 src/
 │
 ├── app/
 │   ├── (marketing)/                 # Public website
-│   │   ├── layout.tsx               # Marketing layout (Navbar + Footer)
-│   │   ├── page.tsx                 
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
 │   │   ├── pricing/page.tsx
 │   │   ├── about/page.tsx
-│   │   └── _sections/               # Landing-only components
+│   │   └── _sections/
 │   │       ├── Hero.tsx
 │   │       ├── Stats.tsx
 │   │       ├── Features.tsx
 │   │       ├── Testimonials.tsx
 │   │       └── CTA.tsx
 │   │
-│   ├── (auth)/                      # Authentication
-│   │   ├── layout.tsx               # Minimal auth layout
+│   ├── (auth)/
+│   │   ├── layout.tsx
 │   │   ├── signin/page.tsx
 │   │   ├── signup/page.tsx
 │   │   ├── forgot-password/page.tsx
 │   │   └── verify-otp/page.tsx
 │   │
-│   ├── (dashboard)/                 # Protected app area
-│   │   ├── layout.tsx               # Sidebar layout
+│   ├── (dashboard)/
+│   │   ├── layout.tsx
 │   │   ├── dashboard/page.tsx
 │   │   ├── admin/page.tsx
 │   │   └── settings/page.tsx
 │   │
-│   ├── api/                         # API routes
+│   ├── api/
 │   │
-│   ├── layout.tsx                   # Root layout
+│   ├── layout.tsx
 │   ├── globals.css
 │   └── not-found.tsx
 │
-├── components/                      # GLOBAL reusable components only
-│   ├── ui/                          # Design system components
+├── components/
+│   ├── ui/
 │   │   ├── Button.tsx
 │   │   ├── Container.tsx
 │   │   ├── Badge.tsx
 │   │   └── Card.tsx
 │   │
-│   ├── layout/
-│   │   ├── Navbar.tsx
-│   │   ├── Footer.tsx
-│   │   └── Sidebar.tsx
+│   └── layout/
+│       ├── Navbar.tsx
+│       ├── Footer.tsx
+│       └── Sidebar.tsx
 │
-├── lib/                             # Config, helpers
+├── lib/
 │   ├── axios.ts
 │   ├── auth.ts
 │   └── utils.ts
 │
-├── services/                        # API calls
+├── services/
 ├── hooks/
 ├── store/
 ├── types/
-├── constants/
+└── constants/
+```
