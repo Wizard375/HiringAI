@@ -4,7 +4,15 @@ import { useEffect, useState } from "react";
 import Particles from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 
-export default function HeroParticles() {
+type HeroParticlesProps = {
+  className?: string;
+  id?: string;
+};
+
+export default function HeroParticles({
+  className = "absolute inset-0 -z-10",
+  id = "hero-particles",
+}: HeroParticlesProps) {
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
@@ -17,7 +25,7 @@ export default function HeroParticles() {
 
   return (
     <Particles
-      id="hero-particles"
+      id={id}
       options={{
         background: {
           color: "transparent",
@@ -56,7 +64,7 @@ export default function HeroParticles() {
         },
         detectRetina: true,
       }}
-      className="absolute inset-0 -z-10"
+      className={className}
     />
   );
 }

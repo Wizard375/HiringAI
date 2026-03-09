@@ -76,7 +76,7 @@ export default function Navbar() {
         {/* Desktop Buttons */}
         <div className="hidden lg:flex items-center gap-4">
           <Link
-            href="/login"
+            href="/signin"
             data-cursor="invert"
             className="px-5 py-2.5 rounded-xl border border-primary text-primary font-semibold hover:bg-green-600 hover:text-white transition"
           >
@@ -119,7 +119,7 @@ export default function Navbar() {
               <Link href="#contact">Contact</Link>
 
               <Link
-                href="/login"
+                href="/signin"
                 className="mt-4 px-4 py-2 rounded-lg border border-primary text-primary text-center"
               >
                 Login
